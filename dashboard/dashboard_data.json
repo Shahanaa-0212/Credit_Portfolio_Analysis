@@ -1,0 +1,1514 @@
+{
+  "total_borrowers": 50000,
+  "overall_revenue": 77547.5608464,
+  "overall_loan": 14463.7465,
+  "overall_default_rate": 19.842000000000002,
+  "cluster_summary": [
+    {
+      "Cluster": "0",
+      "Borrowers": 14018,
+      "Default_Rate": 19.011271222713656,
+      "Average_Revenue": 123648.3677493223,
+      "Average_DTI": 17.28032672278499,
+      "Average_Loan": 24755.553573976315,
+      "Average_FICO": 710.4615137680125,
+      "Portfolio_Share": 28.036
+    },
+    {
+      "Cluster": "1",
+      "Borrowers": 18567,
+      "Default_Rate": 19.545430064092205,
+      "Average_Revenue": 59882.99190068401,
+      "Average_DTI": 19.591149889589055,
+      "Average_Loan": 10840.857435234557,
+      "Average_FICO": 694.8984757903808,
+      "Portfolio_Share": 37.134
+    },
+    {
+      "Cluster": "2",
+      "Borrowers": 17415,
+      "Default_Rate": 20.82687338501292,
+      "Average_Revenue": 59272.33491759977,
+      "Average_DTI": 17.73930175136377,
+      "Average_Loan": 10042.019810508182,
+      "Average_FICO": 691.8185472294,
+      "Portfolio_Share": 34.83
+    }
+  ],
+  "category_profiles": {
+    "emp_length": [
+      {
+        "Cluster": "0",
+        "emp_length": "1 year",
+        "Borrowers": 745,
+        "Percentage": 5.314595520045655
+      },
+      {
+        "Cluster": "0",
+        "emp_length": "10+ years",
+        "Borrowers": 5773,
+        "Percentage": 41.18276501640747
+      },
+      {
+        "Cluster": "0",
+        "emp_length": "2 years",
+        "Borrowers": 1096,
+        "Percentage": 7.81851904693965
+      },
+      {
+        "Cluster": "0",
+        "emp_length": "3 years",
+        "Borrowers": 988,
+        "Percentage": 7.0480810386645745
+      },
+      {
+        "Cluster": "0",
+        "emp_length": "4 years",
+        "Borrowers": 780,
+        "Percentage": 5.564274504208874
+      },
+      {
+        "Cluster": "0",
+        "emp_length": "5 years",
+        "Borrowers": 815,
+        "Percentage": 5.813953488372093
+      },
+      {
+        "Cluster": "0",
+        "emp_length": "6 years",
+        "Borrowers": 619,
+        "Percentage": 4.415751177058068
+      },
+      {
+        "Cluster": "0",
+        "emp_length": "7 years",
+        "Borrowers": 557,
+        "Percentage": 3.973462690826081
+      },
+      {
+        "Cluster": "0",
+        "emp_length": "8 years",
+        "Borrowers": 636,
+        "Percentage": 4.537023826508775
+      },
+      {
+        "Cluster": "0",
+        "emp_length": "9 years",
+        "Borrowers": 541,
+        "Percentage": 3.859323726637181
+      },
+      {
+        "Cluster": "0",
+        "emp_length": "< 1 year",
+        "Borrowers": 1081,
+        "Percentage": 7.711513768012555
+      },
+      {
+        "Cluster": "0",
+        "emp_length": "NI",
+        "Borrowers": 387,
+        "Percentage": 2.7607361963190185
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "1 year",
+        "Borrowers": 1314,
+        "Percentage": 7.077072224915172
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "10+ years",
+        "Borrowers": 5618,
+        "Percentage": 30.257984596326814
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "2 years",
+        "Borrowers": 1710,
+        "Percentage": 9.20988851187591
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "3 years",
+        "Borrowers": 1425,
+        "Percentage": 7.674907093229924
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "4 years",
+        "Borrowers": 1170,
+        "Percentage": 6.301502666020359
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "5 years",
+        "Borrowers": 1158,
+        "Percentage": 6.236871869445791
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "6 years",
+        "Borrowers": 909,
+        "Percentage": 4.89578284052351
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "7 years",
+        "Borrowers": 837,
+        "Percentage": 4.507998061076103
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "8 years",
+        "Borrowers": 893,
+        "Percentage": 4.809608445090753
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "9 years",
+        "Borrowers": 715,
+        "Percentage": 3.85091829590133
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "< 1 year",
+        "Borrowers": 1529,
+        "Percentage": 8.235040663542845
+      },
+      {
+        "Cluster": "1",
+        "emp_length": "NI",
+        "Borrowers": 1289,
+        "Percentage": 6.942424732051489
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "1 year",
+        "Borrowers": 1266,
+        "Percentage": 7.2695951765719204
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "10+ years",
+        "Borrowers": 4996,
+        "Percentage": 28.687912718920472
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "2 years",
+        "Borrowers": 1696,
+        "Percentage": 9.738730979041057
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "3 years",
+        "Borrowers": 1463,
+        "Percentage": 8.400803904679874
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "4 years",
+        "Borrowers": 1080,
+        "Percentage": 6.2015503875969
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "5 years",
+        "Borrowers": 1108,
+        "Percentage": 6.362331323571634
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "6 years",
+        "Borrowers": 797,
+        "Percentage": 4.576514498995119
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "7 years",
+        "Borrowers": 767,
+        "Percentage": 4.404249210450761
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "8 years",
+        "Borrowers": 817,
+        "Percentage": 4.691358024691358
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "9 years",
+        "Borrowers": 691,
+        "Percentage": 3.9678438128050533
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "< 1 year",
+        "Borrowers": 1437,
+        "Percentage": 8.251507321274763
+      },
+      {
+        "Cluster": "2",
+        "emp_length": "NI",
+        "Borrowers": 1297,
+        "Percentage": 7.447602641401091
+      }
+    ],
+    "purpose": [
+      {
+        "Cluster": "0",
+        "purpose": "car",
+        "Borrowers": 58,
+        "Percentage": 0.41375374518476243
+      },
+      {
+        "Cluster": "0",
+        "purpose": "credit_card",
+        "Borrowers": 3127,
+        "Percentage": 22.30703381366814
+      },
+      {
+        "Cluster": "0",
+        "purpose": "debt_consolidation",
+        "Borrowers": 8514,
+        "Percentage": 60.73619631901841
+      },
+      {
+        "Cluster": "0",
+        "purpose": "home_improvement",
+        "Borrowers": 1116,
+        "Percentage": 7.961192752175774
+      },
+      {
+        "Cluster": "0",
+        "purpose": "house",
+        "Borrowers": 121,
+        "Percentage": 0.8631759166785562
+      },
+      {
+        "Cluster": "0",
+        "purpose": "major_purchase",
+        "Borrowers": 249,
+        "Percentage": 1.7762876301897559
+      },
+      {
+        "Cluster": "0",
+        "purpose": "medical",
+        "Borrowers": 87,
+        "Percentage": 0.6206306177771437
+      },
+      {
+        "Cluster": "0",
+        "purpose": "moving",
+        "Borrowers": 34,
+        "Percentage": 0.24254529890141246
+      },
+      {
+        "Cluster": "0",
+        "purpose": "other",
+        "Borrowers": 447,
+        "Percentage": 3.188757312027393
+      },
+      {
+        "Cluster": "0",
+        "purpose": "renewable_energy",
+        "Borrowers": 6,
+        "Percentage": 0.04280211157083749
+      },
+      {
+        "Cluster": "0",
+        "purpose": "small_business",
+        "Borrowers": 226,
+        "Percentage": 1.6122128691682125
+      },
+      {
+        "Cluster": "0",
+        "purpose": "vacation",
+        "Borrowers": 25,
+        "Percentage": 0.17834213154515624
+      },
+      {
+        "Cluster": "0",
+        "purpose": "wedding",
+        "Borrowers": 8,
+        "Percentage": 0.057069482094449994
+      },
+      {
+        "Cluster": "1",
+        "purpose": "car",
+        "Borrowers": 218,
+        "Percentage": 1.1741261377713146
+      },
+      {
+        "Cluster": "1",
+        "purpose": "credit_card",
+        "Borrowers": 4036,
+        "Percentage": 21.737491247912963
+      },
+      {
+        "Cluster": "1",
+        "purpose": "debt_consolidation",
+        "Borrowers": 10765,
+        "Percentage": 57.97921042710185
+      },
+      {
+        "Cluster": "1",
+        "purpose": "educational",
+        "Borrowers": 7,
+        "Percentage": 0.03770129800183121
+      },
+      {
+        "Cluster": "1",
+        "purpose": "home_improvement",
+        "Borrowers": 1028,
+        "Percentage": 5.53670490655464
+      },
+      {
+        "Cluster": "1",
+        "purpose": "house",
+        "Borrowers": 90,
+        "Percentage": 0.4847309743092583
+      },
+      {
+        "Cluster": "1",
+        "purpose": "major_purchase",
+        "Borrowers": 353,
+        "Percentage": 1.9012225992352023
+      },
+      {
+        "Cluster": "1",
+        "purpose": "medical",
+        "Borrowers": 235,
+        "Percentage": 1.265686432918619
+      },
+      {
+        "Cluster": "1",
+        "purpose": "moving",
+        "Borrowers": 164,
+        "Percentage": 0.8832875531857597
+      },
+      {
+        "Cluster": "1",
+        "purpose": "other",
+        "Borrowers": 1297,
+        "Percentage": 6.985511929767868
+      },
+      {
+        "Cluster": "1",
+        "purpose": "renewable_energy",
+        "Borrowers": 9,
+        "Percentage": 0.048473097430925836
+      },
+      {
+        "Cluster": "1",
+        "purpose": "small_business",
+        "Borrowers": 176,
+        "Percentage": 0.9479183497603275
+      },
+      {
+        "Cluster": "1",
+        "purpose": "vacation",
+        "Borrowers": 149,
+        "Percentage": 0.8024990574675499
+      },
+      {
+        "Cluster": "1",
+        "purpose": "wedding",
+        "Borrowers": 40,
+        "Percentage": 0.2154359885818926
+      },
+      {
+        "Cluster": "2",
+        "purpose": "car",
+        "Borrowers": 263,
+        "Percentage": 1.5101923629055412
+      },
+      {
+        "Cluster": "2",
+        "purpose": "credit_card",
+        "Borrowers": 3711,
+        "Percentage": 21.30921619293712
+      },
+      {
+        "Cluster": "2",
+        "purpose": "debt_consolidation",
+        "Borrowers": 9786,
+        "Percentage": 56.192937123169685
+      },
+      {
+        "Cluster": "2",
+        "purpose": "educational",
+        "Borrowers": 3,
+        "Percentage": 0.01722652885443583
+      },
+      {
+        "Cluster": "2",
+        "purpose": "home_improvement",
+        "Borrowers": 1050,
+        "Percentage": 6.029285099052541
+      },
+      {
+        "Cluster": "2",
+        "purpose": "house",
+        "Borrowers": 93,
+        "Percentage": 0.5340223944875108
+      },
+      {
+        "Cluster": "2",
+        "purpose": "major_purchase",
+        "Borrowers": 414,
+        "Percentage": 2.3772609819121446
+      },
+      {
+        "Cluster": "2",
+        "purpose": "medical",
+        "Borrowers": 278,
+        "Percentage": 1.5963250071777204
+      },
+      {
+        "Cluster": "2",
+        "purpose": "moving",
+        "Borrowers": 163,
+        "Percentage": 0.9359747344243469
+      },
+      {
+        "Cluster": "2",
+        "purpose": "other",
+        "Borrowers": 1251,
+        "Percentage": 7.183462532299742
+      },
+      {
+        "Cluster": "2",
+        "purpose": "renewable_energy",
+        "Borrowers": 14,
+        "Percentage": 0.08039046798736721
+      },
+      {
+        "Cluster": "2",
+        "purpose": "small_business",
+        "Borrowers": 175,
+        "Percentage": 1.00488084984209
+      },
+      {
+        "Cluster": "2",
+        "purpose": "vacation",
+        "Borrowers": 185,
+        "Percentage": 1.0623026126902095
+      },
+      {
+        "Cluster": "2",
+        "purpose": "wedding",
+        "Borrowers": 29,
+        "Percentage": 0.16652311225954636
+      }
+    ],
+    "home_ownership_n": [
+      {
+        "Cluster": "0",
+        "home_ownership_n": "MORTGAGE",
+        "Borrowers": 9526,
+        "Percentage": 67.95548580396633
+      },
+      {
+        "Cluster": "0",
+        "home_ownership_n": "OTHER",
+        "Borrowers": 3,
+        "Percentage": 0.021401055785418746
+      },
+      {
+        "Cluster": "0",
+        "home_ownership_n": "OWN",
+        "Borrowers": 1277,
+        "Percentage": 9.10971607932658
+      },
+      {
+        "Cluster": "0",
+        "home_ownership_n": "RENT",
+        "Borrowers": 3212,
+        "Percentage": 22.91339706092167
+      },
+      {
+        "Cluster": "1",
+        "home_ownership_n": "MORTGAGE",
+        "Borrowers": 8425,
+        "Percentage": 45.37620509506113
+      },
+      {
+        "Cluster": "1",
+        "home_ownership_n": "OTHER",
+        "Borrowers": 5,
+        "Percentage": 0.026929498572736577
+      },
+      {
+        "Cluster": "1",
+        "home_ownership_n": "OWN",
+        "Borrowers": 2006,
+        "Percentage": 10.804114827381914
+      },
+      {
+        "Cluster": "1",
+        "home_ownership_n": "RENT",
+        "Borrowers": 8131,
+        "Percentage": 43.79275057898422
+      },
+      {
+        "Cluster": "2",
+        "home_ownership_n": "MORTGAGE",
+        "Borrowers": 6984,
+        "Percentage": 40.10335917312661
+      },
+      {
+        "Cluster": "2",
+        "home_ownership_n": "OTHER",
+        "Borrowers": 7,
+        "Percentage": 0.040195233993683605
+      },
+      {
+        "Cluster": "2",
+        "home_ownership_n": "OWN",
+        "Borrowers": 2051,
+        "Percentage": 11.777203560149296
+      },
+      {
+        "Cluster": "2",
+        "home_ownership_n": "RENT",
+        "Borrowers": 8373,
+        "Percentage": 48.079242032730406
+      }
+    ],
+    "addr_state": [
+      {
+        "Cluster": "0",
+        "addr_state": "AK",
+        "Borrowers": 47,
+        "Percentage": 0.3352832073048937
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "AL",
+        "Borrowers": 156,
+        "Percentage": 1.112854900841775
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "AR",
+        "Borrowers": 85,
+        "Percentage": 0.6063632472535312
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "AZ",
+        "Borrowers": 315,
+        "Percentage": 2.2471108574689684
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "CA",
+        "Borrowers": 2237,
+        "Percentage": 15.95805393066058
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "CO",
+        "Borrowers": 326,
+        "Percentage": 2.3255813953488373
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "CT",
+        "Borrowers": 207,
+        "Percentage": 1.4766728491938936
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "DC",
+        "Borrowers": 32,
+        "Percentage": 0.22827792837779998
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "DE",
+        "Borrowers": 37,
+        "Percentage": 0.2639463546868312
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "FL",
+        "Borrowers": 881,
+        "Percentage": 6.284776715651305
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "GA",
+        "Borrowers": 436,
+        "Percentage": 3.1102867741475246
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "HI",
+        "Borrowers": 61,
+        "Percentage": 0.43515480097018117
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "ID",
+        "Borrowers": 10,
+        "Percentage": 0.0713368526180625
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "IL",
+        "Borrowers": 570,
+        "Percentage": 4.066200599229562
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "IN",
+        "Borrowers": 211,
+        "Percentage": 1.5052075902411186
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "KS",
+        "Borrowers": 119,
+        "Percentage": 0.8489085461549436
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "KY",
+        "Borrowers": 112,
+        "Percentage": 0.7989727493222999
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "LA",
+        "Borrowers": 173,
+        "Percentage": 1.2341275502924811
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "MA",
+        "Borrowers": 370,
+        "Percentage": 2.6394635468683125
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "MD",
+        "Borrowers": 388,
+        "Percentage": 2.7678698815808245
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "ME",
+        "Borrowers": 15,
+        "Percentage": 0.10700527892709374
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "MI",
+        "Borrowers": 320,
+        "Percentage": 2.282779283778
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "MN",
+        "Borrowers": 207,
+        "Percentage": 1.4766728491938936
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "MO",
+        "Borrowers": 203,
+        "Percentage": 1.4481381081466687
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "MS",
+        "Borrowers": 79,
+        "Percentage": 0.5635611356826936
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "MT",
+        "Borrowers": 24,
+        "Percentage": 0.17120844628334997
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "NC",
+        "Borrowers": 385,
+        "Percentage": 2.746468825795406
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "ND",
+        "Borrowers": 16,
+        "Percentage": 0.11413896418889999
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "NE",
+        "Borrowers": 20,
+        "Percentage": 0.142673705236125
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "NH",
+        "Borrowers": 61,
+        "Percentage": 0.43515480097018117
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "NJ",
+        "Borrowers": 558,
+        "Percentage": 3.980596376087887
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "NM",
+        "Borrowers": 73,
+        "Percentage": 0.5207590241118562
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "NV",
+        "Borrowers": 184,
+        "Percentage": 1.3125980881723498
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "NY",
+        "Borrowers": 1153,
+        "Percentage": 8.225139106862606
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "OH",
+        "Borrowers": 371,
+        "Percentage": 2.6465972321301185
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "OK",
+        "Borrowers": 99,
+        "Percentage": 0.7062348409188186
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "OR",
+        "Borrowers": 163,
+        "Percentage": 1.1627906976744187
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "PA",
+        "Borrowers": 431,
+        "Percentage": 3.074618347838493
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "RI",
+        "Borrowers": 45,
+        "Percentage": 0.3210158367812812
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "SC",
+        "Borrowers": 158,
+        "Percentage": 1.1271222713653872
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "SD",
+        "Borrowers": 25,
+        "Percentage": 0.17834213154515624
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "TN",
+        "Borrowers": 198,
+        "Percentage": 1.4124696818376372
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "TX",
+        "Borrowers": 1340,
+        "Percentage": 9.559138250820373
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "UT",
+        "Borrowers": 108,
+        "Percentage": 0.7704380082750749
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "VA",
+        "Borrowers": 451,
+        "Percentage": 3.2172920530746185
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "VT",
+        "Borrowers": 27,
+        "Percentage": 0.19260950206876873
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "WA",
+        "Borrowers": 307,
+        "Percentage": 2.1900413753745185
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "WI",
+        "Borrowers": 142,
+        "Percentage": 1.0129833071764873
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "WV",
+        "Borrowers": 46,
+        "Percentage": 0.32814952204308745
+      },
+      {
+        "Cluster": "0",
+        "addr_state": "WY",
+        "Borrowers": 36,
+        "Percentage": 0.25681266942502495
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "AK",
+        "Borrowers": 28,
+        "Percentage": 0.15080519200732484
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "AL",
+        "Borrowers": 260,
+        "Percentage": 1.400333925782302
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "AR",
+        "Borrowers": 171,
+        "Percentage": 0.9209888511875909
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "AZ",
+        "Borrowers": 458,
+        "Percentage": 2.4667420692626707
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "CA",
+        "Borrowers": 2544,
+        "Percentage": 13.701728873808369
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "CO",
+        "Borrowers": 409,
+        "Percentage": 2.2028329832498517
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "CT",
+        "Borrowers": 239,
+        "Percentage": 1.2872300317768082
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "DC",
+        "Borrowers": 45,
+        "Percentage": 0.24236548715462916
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "DE",
+        "Borrowers": 65,
+        "Percentage": 0.3500834814455755
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "FL",
+        "Borrowers": 1400,
+        "Percentage": 7.540259600366241
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "GA",
+        "Borrowers": 595,
+        "Percentage": 3.2046103301556523
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "HI",
+        "Borrowers": 107,
+        "Percentage": 0.5762912694565627
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "ID",
+        "Borrowers": 16,
+        "Percentage": 0.08617439543275704
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "IL",
+        "Borrowers": 724,
+        "Percentage": 3.899391393332256
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "IN",
+        "Borrowers": 342,
+        "Percentage": 1.8419777023751818
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "KS",
+        "Borrowers": 164,
+        "Percentage": 0.8832875531857597
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "KY",
+        "Borrowers": 172,
+        "Percentage": 0.9263747509021382
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "LA",
+        "Borrowers": 228,
+        "Percentage": 1.2279851349167878
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "MA",
+        "Borrowers": 425,
+        "Percentage": 2.289007378682609
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "MD",
+        "Borrowers": 371,
+        "Percentage": 1.9981687940970538
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "ME",
+        "Borrowers": 27,
+        "Percentage": 0.1454192922927775
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "MI",
+        "Borrowers": 499,
+        "Percentage": 2.68756395755911
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "MN",
+        "Borrowers": 323,
+        "Percentage": 1.739645607798783
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "MO",
+        "Borrowers": 326,
+        "Percentage": 1.7558033069424248
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "MS",
+        "Borrowers": 101,
+        "Percentage": 0.5439758711692788
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "MT",
+        "Borrowers": 45,
+        "Percentage": 0.24236548715462916
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "NC",
+        "Borrowers": 501,
+        "Percentage": 2.6983357569882047
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "ND",
+        "Borrowers": 28,
+        "Percentage": 0.15080519200732484
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "NE",
+        "Borrowers": 54,
+        "Percentage": 0.290838584585555
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "NH",
+        "Borrowers": 102,
+        "Percentage": 0.5493617708838262
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "NJ",
+        "Borrowers": 643,
+        "Percentage": 3.4631335164539236
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "NM",
+        "Borrowers": 115,
+        "Percentage": 0.6193784671729412
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "NV",
+        "Borrowers": 292,
+        "Percentage": 1.572682716647816
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "NY",
+        "Borrowers": 1485,
+        "Percentage": 7.998061076102762
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "OH",
+        "Borrowers": 626,
+        "Percentage": 3.3715732213066194
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "OK",
+        "Borrowers": 187,
+        "Percentage": 1.007163246620348
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "OR",
+        "Borrowers": 229,
+        "Percentage": 1.2333710346313354
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "PA",
+        "Borrowers": 628,
+        "Percentage": 3.3823450207357135
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "RI",
+        "Borrowers": 111,
+        "Percentage": 0.597834868314752
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "SC",
+        "Borrowers": 234,
+        "Percentage": 1.2603005332040718
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "SD",
+        "Borrowers": 43,
+        "Percentage": 0.23159368772553454
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "TN",
+        "Borrowers": 306,
+        "Percentage": 1.6480853126514785
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "TX",
+        "Borrowers": 1443,
+        "Percentage": 7.771853288091776
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "UT",
+        "Borrowers": 154,
+        "Percentage": 0.8294285560402865
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "VA",
+        "Borrowers": 534,
+        "Percentage": 2.8760704475682664
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "VT",
+        "Borrowers": 43,
+        "Percentage": 0.23159368772553454
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "WA",
+        "Borrowers": 351,
+        "Percentage": 1.8904507998061075
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "WI",
+        "Borrowers": 264,
+        "Percentage": 1.421877524640491
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "WV",
+        "Borrowers": 70,
+        "Percentage": 0.377012980018312
+      },
+      {
+        "Cluster": "1",
+        "addr_state": "WY",
+        "Borrowers": 40,
+        "Percentage": 0.2154359885818926
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "AK",
+        "Borrowers": 32,
+        "Percentage": 0.1837496411139822
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "AL",
+        "Borrowers": 216,
+        "Percentage": 1.2403100775193798
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "AR",
+        "Borrowers": 117,
+        "Percentage": 0.6718346253229974
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "AZ",
+        "Borrowers": 440,
+        "Percentage": 2.526557565317255
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "CA",
+        "Borrowers": 2519,
+        "Percentage": 14.464542061441286
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "CO",
+        "Borrowers": 378,
+        "Percentage": 2.1705426356589146
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "CT",
+        "Borrowers": 240,
+        "Percentage": 1.3781223083548666
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "DC",
+        "Borrowers": 51,
+        "Percentage": 0.29285099052540914
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "DE",
+        "Borrowers": 57,
+        "Percentage": 0.32730404823428083
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "FL",
+        "Borrowers": 1279,
+        "Percentage": 7.344243468274477
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "GA",
+        "Borrowers": 548,
+        "Percentage": 3.146712604076945
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "HI",
+        "Borrowers": 91,
+        "Percentage": 0.5225380419178869
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "ID",
+        "Borrowers": 28,
+        "Percentage": 0.16078093597473442
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "IL",
+        "Borrowers": 648,
+        "Percentage": 3.7209302325581395
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "IN",
+        "Borrowers": 274,
+        "Percentage": 1.5733563020384724
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "KS",
+        "Borrowers": 144,
+        "Percentage": 0.8268733850129198
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "KY",
+        "Borrowers": 182,
+        "Percentage": 1.0450760838357738
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "LA",
+        "Borrowers": 213,
+        "Percentage": 1.223083548664944
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "MA",
+        "Borrowers": 375,
+        "Percentage": 2.1533161068044793
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "MD",
+        "Borrowers": 352,
+        "Percentage": 2.021246052253804
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "ME",
+        "Borrowers": 21,
+        "Percentage": 0.12058570198105081
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "MI",
+        "Borrowers": 483,
+        "Percentage": 2.773471145564169
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "MN",
+        "Borrowers": 326,
+        "Percentage": 1.8719494688486937
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "MO",
+        "Borrowers": 276,
+        "Percentage": 1.5848406546080964
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "MS",
+        "Borrowers": 81,
+        "Percentage": 0.46511627906976744
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "MT",
+        "Borrowers": 62,
+        "Percentage": 0.35601492965834053
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "NC",
+        "Borrowers": 552,
+        "Percentage": 3.169681309216193
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "ND",
+        "Borrowers": 16,
+        "Percentage": 0.0918748205569911
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "NE",
+        "Borrowers": 48,
+        "Percentage": 0.27562446167097326
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "NH",
+        "Borrowers": 95,
+        "Percentage": 0.5455067470571346
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "NJ",
+        "Borrowers": 619,
+        "Percentage": 3.554407120298593
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "NM",
+        "Borrowers": 95,
+        "Percentage": 0.5455067470571346
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "NV",
+        "Borrowers": 277,
+        "Percentage": 1.5905828308929084
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "NY",
+        "Borrowers": 1420,
+        "Percentage": 8.15389032443296
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "OH",
+        "Borrowers": 619,
+        "Percentage": 3.554407120298593
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "OK",
+        "Borrowers": 166,
+        "Percentage": 0.9532012632787826
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "OR",
+        "Borrowers": 220,
+        "Percentage": 1.2632787826586276
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "PA",
+        "Borrowers": 597,
+        "Percentage": 3.4280792420327306
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "RI",
+        "Borrowers": 83,
+        "Percentage": 0.4766006316393913
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "SC",
+        "Borrowers": 209,
+        "Percentage": 1.2001148435256963
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "SD",
+        "Borrowers": 42,
+        "Percentage": 0.24117140396210163
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "TN",
+        "Borrowers": 277,
+        "Percentage": 1.5905828308929084
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "TX",
+        "Borrowers": 1276,
+        "Percentage": 7.327016939420041
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "UT",
+        "Borrowers": 155,
+        "Percentage": 0.8900373241458512
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "VA",
+        "Borrowers": 464,
+        "Percentage": 2.6643697961527417
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "VT",
+        "Borrowers": 39,
+        "Percentage": 0.2239448751076658
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "WA",
+        "Borrowers": 384,
+        "Percentage": 2.204995693367786
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "WI",
+        "Borrowers": 233,
+        "Percentage": 1.3379270743611829
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "WV",
+        "Borrowers": 63,
+        "Percentage": 0.3617571059431524
+      },
+      {
+        "Cluster": "2",
+        "addr_state": "WY",
+        "Borrowers": 33,
+        "Percentage": 0.18949181739879414
+      }
+    ]
+  },
+  "default_counts": [
+    {
+      "Cluster": "0",
+      "Default": 0,
+      "Borrowers": 11353
+    },
+    {
+      "Cluster": "0",
+      "Default": 1,
+      "Borrowers": 2665
+    },
+    {
+      "Cluster": "1",
+      "Default": 0,
+      "Borrowers": 14938
+    },
+    {
+      "Cluster": "1",
+      "Default": 1,
+      "Borrowers": 3629
+    },
+    {
+      "Cluster": "2",
+      "Default": 0,
+      "Borrowers": 13788
+    },
+    {
+      "Cluster": "2",
+      "Default": 1,
+      "Borrowers": 3627
+    }
+  ]
+}

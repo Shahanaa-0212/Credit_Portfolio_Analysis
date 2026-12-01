@@ -1,7 +1,7 @@
 
 from pathlib import Path
+import json
 
-import numpy as np
 import pandas as pd
 import plotly.express as px
 import streamlit as st
@@ -12,10 +12,7 @@ st.set_page_config(
     layout="wide"
 )
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA_PATH = ROOT / "data" / "raw" / "loans_granting_model_dataset.csv"
-LABELS_PATH = ROOT / "data" / "processed" / "kmeans_labels.npy"
-TARGET_PATH = ROOT / "data" / "processed" / "default_target.npy"
+DATA_PATH = Path(__file__).parent / "dashboard_data.json"
 
 CLUSTER_COLORS = {
     "0": "#2563EB",
@@ -23,67 +20,27 @@ CLUSTER_COLORS = {
     "2": "#10B981"
 }
 
-
 @st.cache_data
 def load_data():
-    required_columns = [
-        "revenue",
-        "dti_n",
-        "loan_amnt",
-        "fico_n",
-        "emp_length",
-        "purpose",
-        "home_ownership_n",
-        "addr_state"
-    ]
-
-    df = pd.read_csv(DATA_PATH, usecols=required_columns)
-    labels = np.load(LABELS_PATH)
-    targets = np.load(TARGET_PATH)
-
-    if len(labels) > len(df) or len(targets) != len(df):
-        raise ValueError("Dataset and saved arrays have incompatible sizes.")
-
-    sample_indices = np.random.default_rng(42).choice(
-        len(df),
-        size=len(labels),
-        replace=False
-    )
-
-    sample = df.iloc[sample_indices].copy()
-    sample["Cluster"] = labels.astype(str)
-    sample["Default"] = targets[sample_indices]
-
-    return sample
-
+    with open(DATA_PATH, "r", encoding="utf-8") as file:
+        return json.load(file)
 
 st.title("Credit Portfolio Analysis")
 st.caption("Unsupervised borrower segmentation using K-Means clustering")
 
-if not DATA_PATH.exists() or not LABELS_PATH.exists() or not TARGET_PATH.exists():
-    st.error("Required project data files are missing. Check the data/raw and data/processed folders.")
+if not DATA_PATH.exists():
+    st.error("Dashboard data file is missing. Please add dashboard_data.json.")
     st.stop()
 
 try:
-    data = load_data()
+    dashboard_data = load_data()
 except Exception as error:
-    st.error(f"Unable to load project data: {error}")
+    st.error(f"Unable to load dashboard data: {error}")
     st.stop()
 
-
-cluster_summary = data.groupby("Cluster").agg(
-    Borrowers=("Cluster", "size"),
-    Default_Rate=("Default", "mean"),
-    Average_Revenue=("revenue", "mean"),
-    Average_DTI=("dti_n", "mean"),
-    Average_Loan=("loan_amnt", "mean"),
-    Average_FICO=("fico_n", "mean")
-).reset_index()
-
-cluster_summary["Default_Rate"] *= 100
-cluster_summary["Portfolio_Share"] = (
-    cluster_summary["Borrowers"] / len(data) * 100
-)
+cluster_summary = pd.DataFrame(dashboard_data["cluster_summary"])
+category_profiles = dashboard_data["category_profiles"]
+default_counts = pd.DataFrame(dashboard_data["default_counts"])
 
 page = st.sidebar.selectbox(
     "Navigate",
@@ -97,9 +54,8 @@ page = st.sidebar.selectbox(
 )
 
 st.sidebar.markdown("---")
-st.sidebar.metric("Sampled Borrowers", f"{len(data):,}")
-st.sidebar.metric("Identified Clusters", data["Cluster"].nunique())
-
+st.sidebar.metric("Sampled Borrowers", f"{dashboard_data['total_borrowers']:,}")
+st.sidebar.metric("Identified Clusters", len(cluster_summary))
 
 if page == "Portfolio Overview":
 
@@ -107,19 +63,16 @@ if page == "Portfolio Overview":
 
     col1, col2, col3, col4 = st.columns(4)
 
-    col1.metric("Borrowers Analyzed", f"{len(data):,}")
-    col2.metric("Average Revenue", f"${data['revenue'].mean():,.0f}")
-    col3.metric("Average Loan", f"${data['loan_amnt'].mean():,.0f}")
-    col4.metric("Historical Default Rate", f"{data['Default'].mean() * 100:.2f}%")
+    col1.metric("Borrowers Analyzed", f"{dashboard_data['total_borrowers']:,}")
+    col2.metric("Average Revenue", f"${dashboard_data['overall_revenue']:,.0f}")
+    col3.metric("Average Loan", f"${dashboard_data['overall_loan']:,.0f}")
+    col4.metric("Historical Default Rate", f"{dashboard_data['overall_default_rate']:.2f}%")
 
     left, right = st.columns(2)
 
     with left:
-        distribution = data["Cluster"].value_counts().sort_index().reset_index()
-        distribution.columns = ["Cluster", "Borrowers"]
-
         fig = px.pie(
-            distribution,
+            cluster_summary,
             names="Cluster",
             values="Borrowers",
             hole=0.45,
@@ -228,17 +181,7 @@ elif page == "Borrower Profiles":
         ]
     )
 
-    profile = (
-        data.groupby(["Cluster", category])
-        .size()
-        .reset_index(name="Borrowers")
-    )
-
-    profile["Percentage"] = (
-        profile["Borrowers"]
-        / profile.groupby("Cluster")["Borrowers"].transform("sum")
-        * 100
-    )
+    profile = pd.DataFrame(category_profiles[category])
 
     top_categories = (
         profile.groupby(category)["Borrowers"]
@@ -268,9 +211,10 @@ elif page == "Default Analysis":
 
     st.header("Historical Default Analysis")
 
-    overall_rate = data["Default"].mean() * 100
-
-    st.metric("Overall Historical Default Rate", f"{overall_rate:.2f}%")
+    st.metric(
+        "Overall Historical Default Rate",
+        f"{dashboard_data['overall_default_rate']:.2f}%"
+    )
 
     fig = px.bar(
         cluster_summary,
@@ -284,12 +228,6 @@ elif page == "Default Analysis":
     )
 
     st.plotly_chart(fig, use_container_width=True)
-
-    default_counts = (
-        data.groupby(["Cluster", "Default"])
-        .size()
-        .reset_index(name="Borrowers")
-    )
 
     default_counts["Status"] = default_counts["Default"].map({
         0: "Non-Default",
@@ -364,7 +302,7 @@ elif page == "Business Insights":
 
     for _, row in cluster_summary.iterrows():
 
-        cluster_id = row["Cluster"]
+        cluster_id = str(row["Cluster"])
 
         name, recommendation = recommendations.get(
             cluster_id,
@@ -384,6 +322,6 @@ elif page == "Business Insights":
         "decisions. Historical default patterns do not establish causation."
     )
 
-
 st.sidebar.markdown("---")
 st.sidebar.caption("Credit Portfolio Analysis | K-Means Segmentation")
+    
